@@ -86,9 +86,9 @@ function Footer() {
                 </a>
               </li>
               <li>
-                <a target="_blank" href="tel:+554797401341" rel="noreferrer">
+                <a target="_blank" href="tel:+5548991725508" rel="noreferrer">
                   <i className="fas fa-phone-alt"></i>
-                  <span>(47) 9740-1341</span>
+                  <span>(48) 9 9172-5508</span>
                 </a>
               </li>
               <li>
