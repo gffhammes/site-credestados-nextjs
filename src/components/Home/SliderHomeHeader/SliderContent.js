@@ -1,7 +1,7 @@
 import React from 'react'
 import Slide from './Slide'
 
-const slides = [
+export const slides = [
   {
     text: 'Antecipe o seu FGTS e receba seu dinheiro em poucas horas',
     imgPath: 'hero-01',
@@ -9,16 +9,10 @@ const slides = [
     buttonTarget: 'fgts',
   },
   {
-    text: 'Portabilidade: reduza sua parcela com taxas a partir de 1,15% a.m',
+    text: 'Portabilidade: reduza o valor da sua parcela',
     imgPath: 'hero-02',
     buttonText: 'Saber mais',
     buttonTarget: '/',
-  },
-  {
-    text: 'Empréstimos consignados com as melhores taxas do mercado',
-    imgPath: 'hero-03',
-    buttonText: 'Saber mais',
-    buttonTarget: 'emprestimo',
   },
 ]
 

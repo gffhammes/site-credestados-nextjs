@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import SliderContent from './SliderContent'
+import SliderContent, { slides } from './SliderContent'
 import Arrow from './Arrow'
 import { useWindowWidth } from '../../../hooks/useWindowWidth'
 
@@ -17,7 +17,7 @@ export const SliderHomeHeader = () => {
   })
 
   const nextSlide = () => {
-    if (state.activeIndex === 2) {
+    if (state.activeIndex === slides.length - 1) {
       setState({
         ...state,
         translate: 0,
@@ -33,11 +33,11 @@ export const SliderHomeHeader = () => {
   }
 
   const prevSlide = () => {
-    if (activeIndex === 0) {
+    if (state.activeIndex === 0) {
       setState({
         ...state,
-        translate: 2 * windowWidth,
-        activeIndex: 2,
+        translate: (slides.length - 1) * windowWidth,
+        activeIndex: slides.length - 1,
       })
     } else {
       setState({
@@ -54,7 +54,7 @@ export const SliderHomeHeader = () => {
       <SliderContent
         translate={state.translate}
         transition={state.transition}
-        width={windowWidth * 3}
+        width={windowWidth * slides.length}
       />
       <Arrow direction="right" handleClick={nextSlide} />
     </div>

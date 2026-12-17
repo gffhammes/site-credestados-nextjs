@@ -9,13 +9,8 @@ function FgtsVantagens() {
 
   const vantagens = [
     {
-      iconPath: '/images/icone-01.webp',
-      title: 'Taxas a partir de 1,59% a.m.',
-      text: 'Crédito pessoal com as melhores condições no mercado.',
-    },
-    {
       iconPath: '/images/icone-02.webp',
-      title: 'Contrate a partir de R$50,00',
+      title: 'Contrate a partir de R$15,00',
       text: 'Fácil contratação e pagamento rápido na conta, tudo digital.',
     },
     {

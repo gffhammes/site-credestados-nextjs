@@ -45,7 +45,7 @@ const smallText =
 const termosDeUso = [
   {
     title: 'DEFINIÇÕES',
-    text: `<strong>CRED ESTADOS:</strong> FONTANELLA SERVIÇOS LTDA, sociedade empresarial de responsabilidade limitada, inscrita no CNPJ sob o n°. 37.111.025/0001-72, com sede na cidade de Balneário Camboriú/SC, na Av. Atlântica – no 1530 – Sala 05 - Centro – CEP: 88.330-009.
+    text: `<strong>CRED ESTADOS:</strong> FONTANELLA SERVIÇOS LTDA, sociedade empresarial de responsabilidade limitada, inscrita no CNPJ sob o n°. 37.111.025/0001-72, com sede na cidade de Palhoça/SC, na R. Albatroz, 35 – Pedra Branca – CEP: 88137-290.
 
 <strong>CLIENTE:</strong> pessoa física com interesse na contratação de crédito.
 
@@ -55,7 +55,7 @@ const termosDeUso = [
   },
   {
     title: 'ACEITAÇÃO',
-    text: `Bem-vindo ao https://www.credestados.com.br/. Este website é controlado e operado pela Cred Estados, empresa localizada na Av Atlântica, 1530 – Sala 05 – Centro – Balneário Camboriú - SC
+    text: `Bem-vindo ao https://www.credestados.com.br/. Este website é controlado e operado pela Cred Estados, empresa localizada na R. Albatroz, 35 – Pedra Branca – Palhoça - SC – CEP: 88137-290
 No presente documento (“Termos de Uso”) você encontrará detalhes sobre as normas relativas ao uso do website e de nossas aplicações. Por favor, leia atentamente as condições descritas neste documento. O acesso, navegação ou utilização de nosso website é a sua declaração de aceitação aos termos e condições aqui propostos.
 Você poderá verificar as disposições destes Termos e da Política de Privacidade a qualquer momento por meio do nosso site.
 
@@ -119,7 +119,7 @@ A CRED ESTADOS adota todas as medidas de segurança técnicas e administrativas 
   },
   {
     title: 'LEGISLAÇÃO E FORO',
-    text: `Estes Termos de Uso serão regidos e interpretados de acordo com a legislação brasileira, independentemente dos conflitos dessas leis com leis de outros estados ou países, sendo competente o Foro da Comarca de Balneário Camboriú - SC, com exclusão de qualquer outro, para dirimir qualquer dúvida decorrente destes Termos de Uso. O usuário consente, expressamente, com a competência desse juízo com exclusão de qualquer outro, por mais privilegiado que seja.`,
+    text: `Estes Termos de Uso serão regidos e interpretados de acordo com a legislação brasileira, independentemente dos conflitos dessas leis com leis de outros estados ou países, sendo competente o Foro da Comarca de Palhoça - SC, com exclusão de qualquer outro, para dirimir qualquer dúvida decorrente destes Termos de Uso. O usuário consente, expressamente, com a competência desse juízo com exclusão de qualquer outro, por mais privilegiado que seja.`,
   },
   {
     title: 'DISPOSIÇÕES FINAIS',

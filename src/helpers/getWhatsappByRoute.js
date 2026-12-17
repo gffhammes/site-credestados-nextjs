@@ -3,11 +3,11 @@ export const getWhatsappByRoute = (route) => {
 
   switch (route) {
     case '/fgts':
-      whatsapp = '4791515234'
+      whatsapp = '4797401341'
       break
 
     default:
-      whatsapp = '48991725508'
+      whatsapp = '4797401341'
   }
 
   return whatsapp

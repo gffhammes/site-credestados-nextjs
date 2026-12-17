@@ -68,28 +68,7 @@ function Footer() {
                 <Link href="/">Home</Link>
               </li>
               <li>
-                <Link href="/emprestimo">Empréstimo</Link>
-              </li>
-              <li>
                 <Link href="/fgts">FGTS</Link>
-              </li>
-              <li>
-                <a
-                  target="_blank"
-                  href="https://docs.google.com/forms/d/e/1FAIpQLScBeveHxeglbvr38am6FIliXA5IYSQ2Kp4JlXzr6AdWBFrYHw/viewform"
-                  rel="noreferrer"
-                >
-                  Trabalhe conosco
-                </a>
-              </li>
-              <li>
-                <a
-                  target="_blank"
-                  href="https://credestados.stormfin.com.br/"
-                  rel="noreferrer"
-                >
-                  Colaborador
-                </a>
               </li>
             </ul>
           </div>
@@ -107,9 +86,9 @@ function Footer() {
                 </a>
               </li>
               <li>
-                <a target="_blank" href="tel:(48) 9 9172-5508" rel="noreferrer">
+                <a target="_blank" href="tel:+554797401341" rel="noreferrer">
                   <i className="fas fa-phone-alt"></i>
-                  <span>(48) 9 9172-5508</span>
+                  <span>(47) 9740-1341</span>
                 </a>
               </li>
               <li>

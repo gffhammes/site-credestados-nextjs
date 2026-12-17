@@ -2,7 +2,6 @@ import Head from 'next/head'
 import { SliderHomeHeader } from '../src/components/Home/SliderHomeHeader/SliderHomeHeader'
 import QuemSomos from '../src/components/Home/QuemSomos'
 import Diferenciais from '../src/components/Home/Diferenciais'
-import Parceiros from '../src/components/Home/Parceiros'
 
 export default function Index() {
   return (
@@ -14,7 +13,6 @@ export default function Index() {
         <SliderHomeHeader />
         <QuemSomos />
         <Diferenciais />
-        <Parceiros />
       </main>
     </>
   )

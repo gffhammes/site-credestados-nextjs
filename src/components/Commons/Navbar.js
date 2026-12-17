@@ -44,15 +44,6 @@ function Navbar() {
               </Link>
             </li>
             <li className="nav-item" onClick={closeMobileMenu}>
-              <Link activeClassName="active" href="/emprestimo">
-                <a
-                  className={`nav-link ${router.pathname == '/emprestimo' ? 'active' : ''}`}
-                >
-                  Empréstimo
-                </a>
-              </Link>
-            </li>
-            <li className="nav-item" onClick={closeMobileMenu}>
               <Link activeClassName="active" href="/fgts">
                 <a
                   className={`nav-link ${router.pathname == '/fgts' ? 'active' : ''}`}
@@ -69,26 +60,6 @@ function Navbar() {
                 <a className={`nav-link ${router.pathname == "/auxilio-brasil" ? "active" : ""}`} >Auxílio Brasil</a>
               </Link>
             </li> */}
-            <li className="nav-item">
-              <a
-                target="_blank"
-                href="https://docs.google.com/forms/d/e/1FAIpQLScBeveHxeglbvr38am6FIliXA5IYSQ2Kp4JlXzr6AdWBFrYHw/viewform"
-                className="nav-link"
-                rel="noreferrer"
-              >
-                Trabalhe conosco
-              </a>
-            </li>
-            <li className="nav-item">
-              <a
-                target="_blank"
-                href="https://credestados.stormfin.com.br/"
-                className="nav-link"
-                rel="noreferrer"
-              >
-                Colaborador
-              </a>
-            </li>
             <Button
               variant="outlined"
               sx={{ marginLeft: isMobile ? '0' : '2rem' }}
