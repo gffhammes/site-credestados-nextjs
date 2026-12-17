@@ -86,7 +86,7 @@ function Footer() {
                 </a>
               </li>
               <li>
-                <a target="_blank" href="tel:+5548991725508" rel="noreferrer">
+                <a target="_blank" href="https://wa.me/5548991725508" rel="noreferrer">
                   <i className="fas fa-phone-alt"></i>
                   <span>(48) 9 9172-5508</span>
                 </a>
